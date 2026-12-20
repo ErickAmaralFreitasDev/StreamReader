@@ -1,0 +1,14 @@
+/home/maul/Documents/Testes/StreamReader/bin/Debug/net10.0/StreamReader
+/home/maul/Documents/Testes/StreamReader/bin/Debug/net10.0/StreamReader.deps.json
+/home/maul/Documents/Testes/StreamReader/bin/Debug/net10.0/StreamReader.runtimeconfig.json
+/home/maul/Documents/Testes/StreamReader/bin/Debug/net10.0/StreamReader.dll
+/home/maul/Documents/Testes/StreamReader/bin/Debug/net10.0/StreamReader.pdb
+/home/maul/Documents/Testes/StreamReader/obj/Debug/net10.0/StreamReader.GeneratedMSBuildEditorConfig.editorconfig
+/home/maul/Documents/Testes/StreamReader/obj/Debug/net10.0/StreamReader.AssemblyInfoInputs.cache
+/home/maul/Documents/Testes/StreamReader/obj/Debug/net10.0/StreamReader.AssemblyInfo.cs
+/home/maul/Documents/Testes/StreamReader/obj/Debug/net10.0/StreamReader.csproj.CoreCompileInputs.cache
+/home/maul/Documents/Testes/StreamReader/obj/Debug/net10.0/StreamReader.dll
+/home/maul/Documents/Testes/StreamReader/obj/Debug/net10.0/refint/StreamReader.dll
+/home/maul/Documents/Testes/StreamReader/obj/Debug/net10.0/StreamReader.pdb
+/home/maul/Documents/Testes/StreamReader/obj/Debug/net10.0/StreamReader.genruntimeconfig.cache
+/home/maul/Documents/Testes/StreamReader/obj/Debug/net10.0/ref/StreamReader.dll
